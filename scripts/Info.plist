@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleName</key><string>VoiceDraft</string>
+    <key>CFBundleDisplayName</key><string>VoiceDraft</string>
+    <key>CFBundleIdentifier</key><string>local.voicedraft.macos</string>
+    <key>CFBundleExecutable</key><string>VoiceDraft</string>
+    <key>CFBundleIconFile</key><string>VoiceDraft.icns</string>
+    <key>CFBundleIconName</key><string>VoiceDraft</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.2.0</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSMicrophoneUsageDescription</key><string>말한 내용을 문장으로 만들기 위해 녹음합니다. 사용자가 선택한 음성 인식 엔진(로컬 온디바이스 또는 클라우드 제공자)으로 전사합니다.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>사용자가 온디바이스 인식을 선택하면 음성을 이 Mac에서 전사합니다.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>사용자가 연결하면 예정된 회의와 참여 링크를 표시합니다.</string>
+    <key>NSLocalNetworkUsageDescription</key><string>사용자가 공유를 시작하면 같은 네트워크에서 문서를 볼 수 있는 임시 링크를 엽니다.</string>
+    <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSHighResolutionCapable</key><true/>
+</dict></plist>
